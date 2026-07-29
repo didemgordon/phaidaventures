@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" fill="none" role="img" aria-label="">
+  <style>
+    .rot { transform-origin: 50% 50%; animation: spin 62s linear infinite; }
+    @keyframes spin { to { transform: rotate(360deg); } }
+    @media (prefers-reduced-motion: reduce) {
+      * { animation: none !important; }
+    }
+  </style>
+    <path d="M28 132 A104 104 0 0 1 132 28" stroke="#517DA4" fill="none" stroke-width="2.6" opacity="0.35"/>
+    <path d="M44 132 A88 88 0 0 1 132 44" stroke="#517DA4" fill="none" stroke-width="2.6" opacity="0.5"/>
+    <path d="M62 132 A70 70 0 0 1 132 62" stroke="#517DA4" fill="none" stroke-width="2.6" opacity="0.7"/>
+    <path d="M82 132 A50 50 0 0 1 132 82" stroke="#1E3A57" fill="none" stroke-width="3"/>
+    <circle class="rot" cx="132" cy="132" r="118" stroke="#517DA4" fill="none" stroke-width="2.6" stroke-dasharray="2 10" opacity="0.4"/>
+    <circle cx="132" cy="132" r="7" fill="#C0A177"/>
+</svg>

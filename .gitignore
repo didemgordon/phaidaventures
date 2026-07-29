@@ -1,0 +1,12 @@
+# macOS
+.DS_Store
+._*
+
+# Local tooling
+.claude/settings.local.json
+
+# Unpublished drafts (not deployed)
+_drafts/
+
+# Claude Code local config
+.claude/

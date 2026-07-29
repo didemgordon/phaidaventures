@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" fill="none" role="img" aria-label="">
+  <style>
+    .rot { transform-origin: 50% 50%; animation: spin 62s linear infinite; }
+    @keyframes spin { to { transform: rotate(360deg); } }
+    @media (prefers-reduced-motion: reduce) {
+      * { animation: none !important; }
+    }
+  </style>
+    <circle cx="118" cy="80" r="10" fill="#1E3A57"/>
+    <circle class="rot" cx="118" cy="80" r="20" stroke="#517DA4" fill="none" stroke-width="2.6" stroke-dasharray="2 8" opacity="0.7"/>
+    <line x1="30" y1="34" x2="112" y2="74" stroke="#517DA4" fill="none" stroke-width="2.6" opacity="0.6"/>
+    <line x1="26" y1="80" x2="110" y2="80" stroke="#517DA4" fill="none" stroke-width="2.6" opacity="0.75"/>
+    <line x1="30" y1="126" x2="112" y2="86" stroke="#517DA4" fill="none" stroke-width="2.6" opacity="0.6"/>
+    <line x1="52" y1="20" x2="114" y2="70" stroke="#517DA4" fill="none" stroke-width="2.6" opacity="0.35"/>
+    <line x1="52" y1="140" x2="114" y2="90" stroke="#517DA4" fill="none" stroke-width="2.6" opacity="0.35"/>
+    <circle cx="30" cy="34" r="5" fill="#517DA4"/>
+    <circle cx="26" cy="80" r="5" fill="#517DA4"/>
+    <circle cx="30" cy="126" r="5" fill="#517DA4"/>
+    <circle cx="52" cy="20" r="4" fill="#8FB3D0"/>
+    <circle cx="52" cy="140" r="4" fill="#8FB3D0"/>
+</svg>

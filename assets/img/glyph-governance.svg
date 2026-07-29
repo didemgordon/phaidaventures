@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" fill="none" role="img" aria-label="">
+  <style>
+    .rot { transform-origin: 50% 50%; animation: spin 62s linear infinite; }
+    @keyframes spin { to { transform: rotate(360deg); } }
+    @media (prefers-reduced-motion: reduce) {
+      * { animation: none !important; }
+    }
+  </style>
+    <rect x="24" y="44" width="112" height="72" stroke="#517DA4" fill="none" stroke-width="2.6" opacity="0.55"/>
+    <rect x="40" y="58" width="80" height="44" stroke="#517DA4" fill="none" stroke-width="2.6" opacity="0.8"/>
+    <line x1="12" y1="80" x2="148" y2="80" stroke="#1E3A57" stroke-width="2.6"/>
+    <circle cx="80" cy="80" r="10" fill="#C0A177" opacity="0.9"/>
+    <circle class="rot" cx="80" cy="80" r="26" stroke="#517DA4" fill="none" stroke-width="2.6" stroke-dasharray="4 10" opacity="0.75"/>
+</svg>

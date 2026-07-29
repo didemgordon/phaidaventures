@@ -1,0 +1,519 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<title>Building blocks</title>
+<meta name="description" content="Component reference for editing the Phaida Ventures site.">
+<link rel="canonical" href="https://www.phaidaventures.com/_templates/components.html">
+
+<meta property="og:site_name" content="Phaida Ventures">
+<meta property="og:locale" content="en_GB">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Building blocks">
+<meta property="og:description" content="Component reference for editing the Phaida Ventures site.">
+<meta property="og:url" content="https://www.phaidaventures.com/_templates/components.html">
+<meta property="og:image" content="https://www.phaidaventures.com/assets/img/og-default.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Building blocks">
+<meta name="robots" content="noindex">
+
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Building blocks">
+<meta name="twitter:description" content="Component reference for editing the Phaida Ventures site.">
+<meta name="twitter:image" content="https://www.phaidaventures.com/assets/img/og-default.png">
+
+<link rel="icon" href="/assets/img/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/assets/img/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
+<meta name="theme-color" content="#12171c">
+
+<link rel="preload" href="/assets/fonts/newsreader-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/css/site.css">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ProfessionalService",
+  "name": "Phaida Ventures",
+  "legalName": "Phaida Ventures O\\u00dc",
+  "url": "https://www.phaidaventures.com",
+  "logo": "https://www.phaidaventures.com/assets/img/favicon-512.png",
+  "image": "https://www.phaidaventures.com/assets/img/og-default.png",
+  "description": "Independent advisory firm working at the intersection of corporate governance, responsible AI, and long term value creation.",
+  "foundingDate": "2018",
+  "email": "didem@phaidaventures.com",
+  "address": { "@type": "PostalAddress", "addressLocality": "Tallinn", "addressCountry": "EE" },
+  "areaServed": ["Europe", "T\\u00fcrkiye", "Estonia", "Central Asia", "Central and Eastern Europe", "Africa"],
+  "sameAs": [
+    "https://www.linkedin.com/company/phaida-ventures",
+    "https://www.linkedin.com/in/didemgordon/"
+  ],
+  "founder": {
+    "@type": "Person",
+    "name": "Didem Gordon",
+    "jobTitle": "Founder and Executive Chair"
+  }
+}
+</script>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+
+<header class="site-header">
+  <div class="container site-header__inner">
+
+    <a class="brand" href="/" aria-label="Phaida Ventures, home">
+      <img src="/assets/img/logo-lockup.svg" alt="Phaida Ventures" width="523" height="100">
+    </a>
+
+    <input class="nav-check" type="checkbox" id="nav-check" aria-label="Show or hide the menu">
+    <label class="nav-toggle" for="nav-check">
+      <span class="nav-toggle__bars" aria-hidden="true"></span>
+      <span class="nav-toggle__open">Menu</span>
+      <span class="nav-toggle__close">Close</span>
+    </label>
+
+    <nav class="nav" aria-label="Primary">
+      <a href="/practice/">Advisory Practice</a>
+      <a href="/insights/">Insights</a>
+      <a href="/track-record/">Track record</a>
+      <a href="/speaking/">Collaboration and Speaking</a>
+      <a href="/about/">About</a>
+      <a href="/contact/">Contact</a>
+    </nav>
+
+  </div>
+</header>
+
+<main id="main">
+<div class="page-header-wrap aurora">
+  <div class="container page-header">
+    <span class="eyebrow">Reference, not a public page</span>
+    <h1 class="page-header__title">Building blocks</h1>
+    <p class="page-header__lede">Every layout component used on this site, rendered above its markup. Copy the markup into a page and replace the words. This file lives in <code>/_templates/</code> and is excluded from search engines.</p>
+  </div>
+</div>
+
+<section class="container section">
+  <div class="rule-label"><span class="eyebrow">Page header</span></div>
+  <p class="meta measure" style="margin-bottom:2rem">Top of every interior page. The aurora wrapper paints the soft colour wash.</p>
+  <div style="border:1px solid var(--line);padding:2rem;background:#fff">
+<div class="page-header-wrap aurora">
+  <div class="container page-header">
+    <span class="eyebrow">Section label</span>
+    <h1 class="page-header__title">The page heading goes here.</h1>
+    <p class="page-header__lede">One or two sentences that set up the page.</p>
+  </div>
+</div>
+  </div>
+  <pre style="overflow-x:auto;background:var(--paper-2);padding:1.25rem;margin-top:1rem;font-size:0.8125rem;line-height:1.6"><code>&lt;div class=&quot;page-header-wrap aurora&quot;&gt;
+  &lt;div class=&quot;container page-header&quot;&gt;
+    &lt;span class=&quot;eyebrow&quot;&gt;Section label&lt;/span&gt;
+    &lt;h1 class=&quot;page-header__title&quot;&gt;The page heading goes here.&lt;/h1&gt;
+    &lt;p class=&quot;page-header__lede&quot;&gt;One or two sentences that set up the page.&lt;/p&gt;
+  &lt;/div&gt;
+&lt;/div&gt;</code></pre>
+</section>
+
+<section class="container section">
+  <div class="rule-label"><span class="eyebrow">Section with a labelled rule</span></div>
+  <p class="meta measure" style="margin-bottom:2rem">The standard way to open a section.</p>
+  <div style="border:1px solid var(--line);padding:2rem;background:#fff">
+<div class="rule-label"><span class="eyebrow">Section label</span></div>
+<h2 class="h-section measure">A section heading, kept to a readable width.</h2>
+  </div>
+  <pre style="overflow-x:auto;background:var(--paper-2);padding:1.25rem;margin-top:1rem;font-size:0.8125rem;line-height:1.6"><code>&lt;div class=&quot;rule-label&quot;&gt;&lt;span class=&quot;eyebrow&quot;&gt;Section label&lt;/span&gt;&lt;/div&gt;
+&lt;h2 class=&quot;h-section measure&quot;&gt;A section heading, kept to a readable width.&lt;/h2&gt;</code></pre>
+</section>
+
+<section class="container section">
+  <div class="rule-label"><span class="eyebrow">Two column split</span></div>
+  <p class="meta measure" style="margin-bottom:2rem">Label on the left, content on the right. Add split--wide-first to flip the proportions. Stacks on mobile.</p>
+  <div style="border:1px solid var(--line);padding:2rem;background:#fff">
+<div class="split">
+  <div><div class="rule-label"><span class="eyebrow">Label</span></div></div>
+  <div>
+    <p class="lede measure">An opening statement, set slightly larger.</p>
+    <p class="mt-4 measure muted">Supporting body copy in a quieter grey.</p>
+  </div>
+</div>
+  </div>
+  <pre style="overflow-x:auto;background:var(--paper-2);padding:1.25rem;margin-top:1rem;font-size:0.8125rem;line-height:1.6"><code>&lt;div class=&quot;split&quot;&gt;
+  &lt;div&gt;&lt;div class=&quot;rule-label&quot;&gt;&lt;span class=&quot;eyebrow&quot;&gt;Label&lt;/span&gt;&lt;/div&gt;&lt;/div&gt;
+  &lt;div&gt;
+    &lt;p class=&quot;lede measure&quot;&gt;An opening statement, set slightly larger.&lt;/p&gt;
+    &lt;p class=&quot;mt-4 measure muted&quot;&gt;Supporting body copy in a quieter grey.&lt;/p&gt;
+  &lt;/div&gt;
+&lt;/div&gt;</code></pre>
+</section>
+
+<section class="container section">
+  <div class="rule-label"><span class="eyebrow">Definition list</span></div>
+  <p class="meta measure" style="margin-bottom:2rem">Term and description rows separated by hairlines. Good for roles, services, credentials.</p>
+  <div style="border:1px solid var(--line);padding:2rem;background:#fff">
+<div class="deflist">
+  <div class="deflist__row">
+    <p class="deflist__term">The term</p>
+    <p class="deflist__desc">The description that goes with it.</p>
+  </div>
+  <div class="deflist__row">
+    <p class="deflist__term">Another term</p>
+    <p class="deflist__desc">Another description.</p>
+  </div>
+</div>
+  </div>
+  <pre style="overflow-x:auto;background:var(--paper-2);padding:1.25rem;margin-top:1rem;font-size:0.8125rem;line-height:1.6"><code>&lt;div class=&quot;deflist&quot;&gt;
+  &lt;div class=&quot;deflist__row&quot;&gt;
+    &lt;p class=&quot;deflist__term&quot;&gt;The term&lt;/p&gt;
+    &lt;p class=&quot;deflist__desc&quot;&gt;The description that goes with it.&lt;/p&gt;
+  &lt;/div&gt;
+  &lt;div class=&quot;deflist__row&quot;&gt;
+    &lt;p class=&quot;deflist__term&quot;&gt;Another term&lt;/p&gt;
+    &lt;p class=&quot;deflist__desc&quot;&gt;Another description.&lt;/p&gt;
+  &lt;/div&gt;
+&lt;/div&gt;</code></pre>
+</section>
+
+<section class="container section">
+  <div class="rule-label"><span class="eyebrow">Numbered practice rows</span></div>
+  <p class="meta measure" style="margin-bottom:2rem">Used on the home and practice pages. The glyph is optional.</p>
+  <div style="border:1px solid var(--line);padding:2rem;background:#fff">
+<div class="practice-row">
+  <p class="practice-row__num">01 <img class="art glyph" src="/assets/img/glyph-governance.svg" alt="" aria-hidden="true" width="160" height="160"></p>
+  <h3 class="practice-row__title"><a href="/practice/governance/">The area of practice</a></h3>
+  <div class="practice-row__body">
+    <p>What it covers, in two or three sentences.</p>
+    <p><a class="arrow-link" href="/practice/governance/">Read more <span class="a">&rarr;</span></a></p>
+  </div>
+</div>
+  </div>
+  <pre style="overflow-x:auto;background:var(--paper-2);padding:1.25rem;margin-top:1rem;font-size:0.8125rem;line-height:1.6"><code>&lt;div class=&quot;practice-row&quot;&gt;
+  &lt;p class=&quot;practice-row__num&quot;&gt;01 &lt;img class=&quot;art glyph&quot; src=&quot;/assets/img/glyph-governance.svg&quot; alt=&quot;&quot; aria-hidden=&quot;true&quot; width=&quot;160&quot; height=&quot;160&quot;&gt;&lt;/p&gt;
+  &lt;h3 class=&quot;practice-row__title&quot;&gt;&lt;a href=&quot;/practice/governance/&quot;&gt;The area of practice&lt;/a&gt;&lt;/h3&gt;
+  &lt;div class=&quot;practice-row__body&quot;&gt;
+    &lt;p&gt;What it covers, in two or three sentences.&lt;/p&gt;
+    &lt;p&gt;&lt;a class=&quot;arrow-link&quot; href=&quot;/practice/governance/&quot;&gt;Read more &lt;span class=&quot;a&quot;&gt;&amp;rarr;&lt;/span&gt;&lt;/a&gt;&lt;/p&gt;
+  &lt;/div&gt;
+&lt;/div&gt;</code></pre>
+</section>
+
+<section class="container section">
+  <div class="rule-label"><span class="eyebrow">Card grid</span></div>
+  <p class="meta measure" style="margin-bottom:2rem">Use grid--2 for two columns, grid--3 for three.</p>
+  <div style="border:1px solid var(--line);padding:2rem;background:#fff">
+<div class="grid grid--3">
+  <div class="card">
+    <p class="card__index">01</p>
+    <h3 class="card__title">Card heading</h3>
+    <p class="card__body">A short paragraph of supporting text.</p>
+  </div>
+  <div class="card">
+    <p class="card__index">02</p>
+    <h3 class="card__title"><a href="/practice/">A linked card heading</a></h3>
+    <p class="card__body">Linked headings get an animated underline on hover.</p>
+  </div>
+</div>
+  </div>
+  <pre style="overflow-x:auto;background:var(--paper-2);padding:1.25rem;margin-top:1rem;font-size:0.8125rem;line-height:1.6"><code>&lt;div class=&quot;grid grid--3&quot;&gt;
+  &lt;div class=&quot;card&quot;&gt;
+    &lt;p class=&quot;card__index&quot;&gt;01&lt;/p&gt;
+    &lt;h3 class=&quot;card__title&quot;&gt;Card heading&lt;/h3&gt;
+    &lt;p class=&quot;card__body&quot;&gt;A short paragraph of supporting text.&lt;/p&gt;
+  &lt;/div&gt;
+  &lt;div class=&quot;card&quot;&gt;
+    &lt;p class=&quot;card__index&quot;&gt;02&lt;/p&gt;
+    &lt;h3 class=&quot;card__title&quot;&gt;&lt;a href=&quot;/practice/&quot;&gt;A linked card heading&lt;/a&gt;&lt;/h3&gt;
+    &lt;p class=&quot;card__body&quot;&gt;Linked headings get an animated underline on hover.&lt;/p&gt;
+  &lt;/div&gt;
+&lt;/div&gt;</code></pre>
+</section>
+
+<section class="container section">
+  <div class="rule-label"><span class="eyebrow">Media card</span></div>
+  <p class="meta measure" style="margin-bottom:2rem">A card with a picture. Used for insights on the home page.</p>
+  <div style="border:1px solid var(--line);padding:2rem;background:#fff">
+<div class="grid grid--2">
+  <article class="media-card">
+    <a class="media-card__thumb" href="/insights/comply-or-explain-for-ai/" tabindex="-1" aria-hidden="true">
+      <img src="/assets/img/og-comply-or-explain.png" alt="" width="1200" height="630" loading="lazy">
+    </a>
+    <div class="media-card__body">
+      <p class="media-card__kicker">22 July 2026 &middot; Capital Markets</p>
+      <h3 class="media-card__title"><a href="/insights/comply-or-explain-for-ai/">The title of the piece</a></h3>
+      <p class="media-card__text">A short summary.</p>
+      <p class="media-card__foot"><a class="arrow-link" href="/insights/comply-or-explain-for-ai/">Read <span class="a">&rarr;</span></a></p>
+    </div>
+  </article>
+</div>
+  </div>
+  <pre style="overflow-x:auto;background:var(--paper-2);padding:1.25rem;margin-top:1rem;font-size:0.8125rem;line-height:1.6"><code>&lt;div class=&quot;grid grid--2&quot;&gt;
+  &lt;article class=&quot;media-card&quot;&gt;
+    &lt;a class=&quot;media-card__thumb&quot; href=&quot;/insights/comply-or-explain-for-ai/&quot; tabindex=&quot;-1&quot; aria-hidden=&quot;true&quot;&gt;
+      &lt;img src=&quot;/assets/img/og-comply-or-explain.png&quot; alt=&quot;&quot; width=&quot;1200&quot; height=&quot;630&quot; loading=&quot;lazy&quot;&gt;
+    &lt;/a&gt;
+    &lt;div class=&quot;media-card__body&quot;&gt;
+      &lt;p class=&quot;media-card__kicker&quot;&gt;22 July 2026 &amp;middot; Capital Markets&lt;/p&gt;
+      &lt;h3 class=&quot;media-card__title&quot;&gt;&lt;a href=&quot;/insights/comply-or-explain-for-ai/&quot;&gt;The title of the piece&lt;/a&gt;&lt;/h3&gt;
+      &lt;p class=&quot;media-card__text&quot;&gt;A short summary.&lt;/p&gt;
+      &lt;p class=&quot;media-card__foot&quot;&gt;&lt;a class=&quot;arrow-link&quot; href=&quot;/insights/comply-or-explain-for-ai/&quot;&gt;Read &lt;span class=&quot;a&quot;&gt;&amp;rarr;&lt;/span&gt;&lt;/a&gt;&lt;/p&gt;
+    &lt;/div&gt;
+  &lt;/article&gt;
+&lt;/div&gt;</code></pre>
+</section>
+
+<section class="container section">
+  <div class="rule-label"><span class="eyebrow">Facts row</span></div>
+  <p class="meta measure" style="margin-bottom:2rem">Short numeric or factual highlights. Add fact--brass to accent one of them.</p>
+  <div style="border:1px solid var(--line);padding:2rem;background:#fff">
+<div class="facts">
+  <div class="fact">
+    <p class="fact__value">35 years</p>
+    <p class="fact__label">What the number refers to</p>
+  </div>
+  <div class="fact fact--brass">
+    <p class="fact__value">2018</p>
+    <p class="fact__label">What the number refers to</p>
+  </div>
+</div>
+  </div>
+  <pre style="overflow-x:auto;background:var(--paper-2);padding:1.25rem;margin-top:1rem;font-size:0.8125rem;line-height:1.6"><code>&lt;div class=&quot;facts&quot;&gt;
+  &lt;div class=&quot;fact&quot;&gt;
+    &lt;p class=&quot;fact__value&quot;&gt;35 years&lt;/p&gt;
+    &lt;p class=&quot;fact__label&quot;&gt;What the number refers to&lt;/p&gt;
+  &lt;/div&gt;
+  &lt;div class=&quot;fact fact--brass&quot;&gt;
+    &lt;p class=&quot;fact__value&quot;&gt;2018&lt;/p&gt;
+    &lt;p class=&quot;fact__label&quot;&gt;What the number refers to&lt;/p&gt;
+  &lt;/div&gt;
+&lt;/div&gt;</code></pre>
+</section>
+
+<section class="container section">
+  <div class="rule-label"><span class="eyebrow">Tick list</span></div>
+  <p class="meta measure" style="margin-bottom:2rem">A list with hairline markers instead of bullets.</p>
+  <div style="border:1px solid var(--line);padding:2rem;background:#fff">
+<ul class="ticks measure">
+  <li>The first item</li>
+  <li>The second item</li>
+</ul>
+  </div>
+  <pre style="overflow-x:auto;background:var(--paper-2);padding:1.25rem;margin-top:1rem;font-size:0.8125rem;line-height:1.6"><code>&lt;ul class=&quot;ticks measure&quot;&gt;
+  &lt;li&gt;The first item&lt;/li&gt;
+  &lt;li&gt;The second item&lt;/li&gt;
+&lt;/ul&gt;</code></pre>
+</section>
+
+<section class="container section">
+  <div class="rule-label"><span class="eyebrow">Pull quote</span></div>
+  <p class="meta measure" style="margin-bottom:2rem">For a single strong sentence. Works on light and dark sections.</p>
+  <div style="border:1px solid var(--line);padding:2rem;background:#fff">
+<blockquote class="pullquote">A single sentence that carries the argument.
+  <cite>Optional attribution</cite>
+</blockquote>
+  </div>
+  <pre style="overflow-x:auto;background:var(--paper-2);padding:1.25rem;margin-top:1rem;font-size:0.8125rem;line-height:1.6"><code>&lt;blockquote class=&quot;pullquote&quot;&gt;A single sentence that carries the argument.
+  &lt;cite&gt;Optional attribution&lt;/cite&gt;
+&lt;/blockquote&gt;</code></pre>
+</section>
+
+<section class="container section">
+  <div class="rule-label"><span class="eyebrow">Callout box</span></div>
+  <p class="meta measure" style="margin-bottom:2rem">A bordered aside. Good in the narrow column of a split.</p>
+  <div style="border:1px solid var(--line);padding:2rem;background:#fff">
+<div class="callout">
+  <span class="callout__label">Label</span>
+  <p>The content of the callout.</p>
+</div>
+  </div>
+  <pre style="overflow-x:auto;background:var(--paper-2);padding:1.25rem;margin-top:1rem;font-size:0.8125rem;line-height:1.6"><code>&lt;div class=&quot;callout&quot;&gt;
+  &lt;span class=&quot;callout__label&quot;&gt;Label&lt;/span&gt;
+  &lt;p&gt;The content of the callout.&lt;/p&gt;
+&lt;/div&gt;</code></pre>
+</section>
+
+<section class="container section">
+  <div class="rule-label"><span class="eyebrow">Table</span></div>
+  <p class="meta measure" style="margin-bottom:2rem">Always wrap tables so they scroll on small screens.</p>
+  <div style="border:1px solid var(--line);padding:2rem;background:#fff">
+<div class="table-wrap">
+  <table>
+    <thead>
+      <tr><th scope="col">Column one</th><th scope="col">Column two</th></tr>
+    </thead>
+    <tbody>
+      <tr><td>A cell</td><td>Another cell</td></tr>
+      <tr><td>A cell</td><td>Another cell</td></tr>
+    </tbody>
+  </table>
+</div>
+  </div>
+  <pre style="overflow-x:auto;background:var(--paper-2);padding:1.25rem;margin-top:1rem;font-size:0.8125rem;line-height:1.6"><code>&lt;div class=&quot;table-wrap&quot;&gt;
+  &lt;table&gt;
+    &lt;thead&gt;
+      &lt;tr&gt;&lt;th scope=&quot;col&quot;&gt;Column one&lt;/th&gt;&lt;th scope=&quot;col&quot;&gt;Column two&lt;/th&gt;&lt;/tr&gt;
+    &lt;/thead&gt;
+    &lt;tbody&gt;
+      &lt;tr&gt;&lt;td&gt;A cell&lt;/td&gt;&lt;td&gt;Another cell&lt;/td&gt;&lt;/tr&gt;
+      &lt;tr&gt;&lt;td&gt;A cell&lt;/td&gt;&lt;td&gt;Another cell&lt;/td&gt;&lt;/tr&gt;
+    &lt;/tbody&gt;
+  &lt;/table&gt;
+&lt;/div&gt;</code></pre>
+</section>
+
+<section class="container section">
+  <div class="rule-label"><span class="eyebrow">Insight row</span></div>
+  <p class="meta measure" style="margin-bottom:2rem">One entry on the insights index, with its thumbnail.</p>
+  <div style="border:1px solid var(--line);padding:2rem;background:#fff">
+<article class="insight-row">
+  <p class="insight-row__date"><time datetime="2026-01-01">1 January 2026</time></p>
+  <div>
+    <h2 class="insight-row__title"><a href="/insights/comply-or-explain-for-ai/">The title of the piece</a></h2>
+    <p class="insight-row__excerpt">The standfirst, repeated here.</p>
+    <p class="insight-row__meta">
+      <span class="tag">Topic one</span>
+      <span class="tag">Topic two</span>
+    </p>
+  </div>
+  <a class="insight-row__thumb" href="/insights/comply-or-explain-for-ai/" tabindex="-1" aria-hidden="true">
+    <img src="/assets/img/og-comply-or-explain.png" alt="" width="1200" height="630" loading="lazy">
+  </a>
+</article>
+  </div>
+  <pre style="overflow-x:auto;background:var(--paper-2);padding:1.25rem;margin-top:1rem;font-size:0.8125rem;line-height:1.6"><code>&lt;article class=&quot;insight-row&quot;&gt;
+  &lt;p class=&quot;insight-row__date&quot;&gt;&lt;time datetime=&quot;2026-01-01&quot;&gt;1 January 2026&lt;/time&gt;&lt;/p&gt;
+  &lt;div&gt;
+    &lt;h2 class=&quot;insight-row__title&quot;&gt;&lt;a href=&quot;/insights/comply-or-explain-for-ai/&quot;&gt;The title of the piece&lt;/a&gt;&lt;/h2&gt;
+    &lt;p class=&quot;insight-row__excerpt&quot;&gt;The standfirst, repeated here.&lt;/p&gt;
+    &lt;p class=&quot;insight-row__meta&quot;&gt;
+      &lt;span class=&quot;tag&quot;&gt;Topic one&lt;/span&gt;
+      &lt;span class=&quot;tag&quot;&gt;Topic two&lt;/span&gt;
+    &lt;/p&gt;
+  &lt;/div&gt;
+  &lt;a class=&quot;insight-row__thumb&quot; href=&quot;/insights/comply-or-explain-for-ai/&quot; tabindex=&quot;-1&quot; aria-hidden=&quot;true&quot;&gt;
+    &lt;img src=&quot;/assets/img/og-comply-or-explain.png&quot; alt=&quot;&quot; width=&quot;1200&quot; height=&quot;630&quot; loading=&quot;lazy&quot;&gt;
+  &lt;/a&gt;
+&lt;/article&gt;</code></pre>
+</section>
+
+<section class="container section">
+  <div class="rule-label"><span class="eyebrow">Portrait treatments</span></div>
+  <p class="meta measure" style="margin-bottom:2rem">A framed photograph, and the navy duotone used on dark sections.</p>
+  <div style="border:1px solid var(--line);padding:2rem;background:#fff">
+<div class="portrait-frame">
+  <img src="/assets/img/didem-gordon.jpg" alt="Portrait of Didem Gordon" width="597" height="897">
+</div>
+
+<img class="portrait-duo" src="/assets/img/didem-duotone.jpg" alt="Portrait of Didem Gordon" width="597" height="897">
+  </div>
+  <pre style="overflow-x:auto;background:var(--paper-2);padding:1.25rem;margin-top:1rem;font-size:0.8125rem;line-height:1.6"><code>&lt;div class=&quot;portrait-frame&quot;&gt;
+  &lt;img src=&quot;/assets/img/didem-gordon.jpg&quot; alt=&quot;Portrait of Didem Gordon&quot; width=&quot;597&quot; height=&quot;897&quot;&gt;
+&lt;/div&gt;
+
+&lt;img class=&quot;portrait-duo&quot; src=&quot;/assets/img/didem-duotone.jpg&quot; alt=&quot;Portrait of Didem Gordon&quot; width=&quot;597&quot; height=&quot;897&quot;&gt;</code></pre>
+</section>
+
+<section class="container section">
+  <div class="rule-label"><span class="eyebrow">Artwork</span></div>
+  <p class="meta measure" style="margin-bottom:2rem">Decorative drawings. Always class art, always aria-hidden, always empty alt.</p>
+  <div style="border:1px solid var(--line);padding:2rem;background:#fff">
+<img class="art glyph glyph--lg" src="/assets/img/glyph-ai.svg" alt="" aria-hidden="true" width="160" height="160">
+<img class="art" src="/assets/img/art-horizon.svg" alt="" aria-hidden="true" width="1600" height="460">
+  </div>
+  <pre style="overflow-x:auto;background:var(--paper-2);padding:1.25rem;margin-top:1rem;font-size:0.8125rem;line-height:1.6"><code>&lt;img class=&quot;art glyph glyph--lg&quot; src=&quot;/assets/img/glyph-ai.svg&quot; alt=&quot;&quot; aria-hidden=&quot;true&quot; width=&quot;160&quot; height=&quot;160&quot;&gt;
+&lt;img class=&quot;art&quot; src=&quot;/assets/img/art-horizon.svg&quot; alt=&quot;&quot; aria-hidden=&quot;true&quot; width=&quot;1600&quot; height=&quot;460&quot;&gt;</code></pre>
+</section>
+
+<section class="container section">
+  <div class="rule-label"><span class="eyebrow">Buttons and links</span></div>
+  <p class="meta measure" style="margin-bottom:2rem">Three link styles.</p>
+  <div style="border:1px solid var(--line);padding:2rem;background:#fff">
+<a class="btn" href="/contact/">Solid button</a>
+<a class="btn btn--ghost" href="/contact/">Ghost button</a>
+<a class="arrow-link" href="/contact/">Arrow link <span class="a">&rarr;</span></a>
+<a class="link" href="/contact/">Inline text link</a>
+  </div>
+  <pre style="overflow-x:auto;background:var(--paper-2);padding:1.25rem;margin-top:1rem;font-size:0.8125rem;line-height:1.6"><code>&lt;a class=&quot;btn&quot; href=&quot;/contact/&quot;&gt;Solid button&lt;/a&gt;
+&lt;a class=&quot;btn btn--ghost&quot; href=&quot;/contact/&quot;&gt;Ghost button&lt;/a&gt;
+&lt;a class=&quot;arrow-link&quot; href=&quot;/contact/&quot;&gt;Arrow link &lt;span class=&quot;a&quot;&gt;&amp;rarr;&lt;/span&gt;&lt;/a&gt;
+&lt;a class=&quot;link&quot; href=&quot;/contact/&quot;&gt;Inline text link&lt;/a&gt;</code></pre>
+</section>
+
+<section class="container section">
+  <div class="rule-label"><span class="eyebrow">Section backgrounds and motion</span></div>
+  <p class="meta measure" style="margin-bottom:2rem">Wrap a section to change its background. Add reveal to fade a block up as it scrolls in.</p>
+  <div style="border:1px solid var(--line);padding:2rem;background:#fff">
+<section class="section section--tint">    <!-- warm band with a faint blue wash -->
+<section class="section section--ink">     <!-- deep navy band -->
+<section class="container section">        <!-- default paper -->
+<section class="hero aurora">             <!-- animated colour wash -->
+
+<div class="reveal">Fades up when scrolled into view.</div>
+<div class="enter enter-2">Fades up once on page load.</div>
+  </div>
+  <pre style="overflow-x:auto;background:var(--paper-2);padding:1.25rem;margin-top:1rem;font-size:0.8125rem;line-height:1.6"><code>&lt;section class=&quot;section section--tint&quot;&gt;    &lt;!-- warm band with a faint blue wash --&gt;
+&lt;section class=&quot;section section--ink&quot;&gt;     &lt;!-- deep navy band --&gt;
+&lt;section class=&quot;container section&quot;&gt;        &lt;!-- default paper --&gt;
+&lt;section class=&quot;hero aurora&quot;&gt;             &lt;!-- animated colour wash --&gt;
+
+&lt;div class=&quot;reveal&quot;&gt;Fades up when scrolled into view.&lt;/div&gt;
+&lt;div class=&quot;enter enter-2&quot;&gt;Fades up once on page load.&lt;/div&gt;</code></pre>
+</section>
+</main>
+
+<footer class="site-footer">
+  <img class="art corner-mark" src="/assets/img/logo-mark-inverse.svg" alt="" aria-hidden="true" width="930" height="689">
+  <div class="container">
+    <div class="footer-grid">
+
+      <div>
+        <img class="footer__logo" src="/assets/img/logo-lockup-inverse.svg" alt="Phaida Ventures" width="523" height="100">
+        <p class="footer__note">Phaida takes its name from the Turkish word <em>fayda</em>: to be of benefit, of use, of value to others. Founded in 2018.</p>
+        <hr class="gradient-rule" style="margin-top:2rem;max-width:16rem">
+      </div>
+
+      <div>
+        <p class="footer__heading">Site</p>
+        <ul class="footer__list">
+          <li><a href="/practice/">Practice</a></li>
+          <li><a href="/practice/growth-and-governance/">Growth &amp; Development</a></li>
+          <li><a href="/practice/governance/">Board &amp; Governance</a></li>
+          <li><a href="/practice/strategic-advisory/">Impact &amp; Strategy</a></li>
+          <li><a href="/insights/">Insights</a></li>
+          <li><a href="/track-record/">Track record</a></li>
+          <li><a href="/speaking/">Collaboration and Speaking</a></li>
+          <li><a href="/about/">About the firm</a></li>
+          <li><a href="/didem-gordon/">Didem Gordon</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <p class="footer__heading">Contact</p>
+        <ul class="footer__list">
+          <li>Didem Gordon<br>Founder and Executive Chair</li>
+          <li><a href="mailto:didem@phaidaventures.com">didem@phaidaventures.com</a></li>
+          <li><a href="https://www.linkedin.com/company/phaida-ventures" rel="noopener">LinkedIn, Phaida Ventures</a></li>
+          <li><a href="https://www.linkedin.com/in/didemgordon/" rel="noopener">LinkedIn, Didem Gordon</a></li>
+        </ul>
+
+        <p class="footer__heading" style="margin-top:1.75rem">Offices</p>
+        <ul class="footer__list">
+          <li>Tallinn, Estonia. Registered office.</li>
+          <li>Istanbul, T&uuml;rkiye. Operating base.</li>
+        </ul>
+      </div>
+
+    </div>
+
+    <div class="footer-bottom">
+      <span>&copy; 2026 Phaida Ventures O&Uuml;. All rights reserved.</span>
+      <span>Governance &middot; Responsible AI &middot; Board advisory</span>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>
